@@ -1,0 +1,8 @@
+id = "azure-sierra-theme"
+name = "Azure Sierra Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "A azure sierra theme for Zed."
+repository = "https://github.com/example/azure-sierra-theme"
+themes = ["./themes/azure-sierra.json"]
